@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+
+# Environment & secrets
+.env
+.env.*
+*.key
+*.pem
+*.secret
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Original video source (too large for git)
+*.mp4
+
+# Screenshots (development only)
+screenshots/
+
+# Claude session transcripts
+.claude/**/*.jsonl

@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vitamix — The Art of Blending</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ========== LOADER ========== -->
+  <div id="loader">
+    <div class="loader-inner">
+      <span class="loader-brand">VITAMIX</span>
+      <div class="loader-track">
+        <div id="loader-bar"></div>
+      </div>
+      <span id="loader-percent">0%</span>
+    </div>
+  </div>
+
+  <!-- ========== HEADER ========== -->
+  <header class="site-header">
+    <nav>
+      <a href="#" class="logo">VITAMIX</a>
+      <div class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#specs">Specs</a>
+        <a href="#order" class="nav-cta">Order Now</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ========== HERO (standalone 100vh) ========== -->
+  <section class="hero-standalone" id="hero">
+    <div class="hero-content">
+      <span class="section-label">Introducing</span>
+      <h1 class="hero-heading">
+        <span class="word">THE</span>
+        <span class="word">ART</span>
+        <span class="word accent">OF</span>
+        <span class="word">BLENDING</span>
+      </h1>
+      <p class="hero-tagline">Professional-grade performance.<br>Crafted for perfection.</p>
+    </div>
+    <div class="scroll-indicator">
+      <span>Scroll to explore</span>
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+        <path d="M12 5v14M5 12l7 7 7-7"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- ========== CANVAS (fixed, right 2/3) ========== -->
+  <div class="canvas-wrap" id="canvas-wrap">
+    <canvas id="canvas"></canvas>
+  </div>
+
+  <!-- ========== DARK OVERLAY ========== -->
+  <div id="dark-overlay"></div>
+
+  <!-- ========== MARQUEE ========== -->
+  <div class="marquee-wrap" id="marquee-wrap" data-scroll-speed="-30">
+    <div class="marquee-text">PRECISION &nbsp;&middot;&nbsp; POWER &nbsp;&middot;&nbsp; PERFORMANCE &nbsp;&middot;&nbsp; PRECISION &nbsp;&middot;&nbsp; POWER &nbsp;&middot;&nbsp; PERFORMANCE &nbsp;&middot;&nbsp; PRECISION &nbsp;&middot;&nbsp; POWER &nbsp;&middot;&nbsp; PERFORMANCE</div>
+  </div>
+
+  <!-- ========== SCROLL CONTAINER ========== -->
+  <div id="scroll-container">
+
+    <!-- 001 — Power -->
+    <section class="scroll-section section-content" id="features"
+             data-enter="18" data-leave="34" data-animation="slide-left">
+      <div class="section-inner">
+        <span class="section-label">001 / Power</span>
+        <h2 class="section-heading">Unmatched<br>Raw Power</h2>
+        <p class="section-body">A 2.2 peak horsepower motor tears through the toughest ingredients — frozen fruits, nuts, seeds, and ice — with effortless precision. No chunk left behind.</p>
+      </div>
+    </section>
+
+    <!-- 002 — Precision -->
+    <section class="scroll-section section-content"
+             data-enter="34" data-leave="48" data-animation="fade-up">
+      <div class="section-inner">
+        <span class="section-label">002 / Precision</span>
+        <h2 class="section-heading">Intelligent<br>Control</h2>
+        <p class="section-body">The digital timer and five pre-programmed settings deliver consistent results every time. Set it, walk away, and return to perfection.</p>
+      </div>
+    </section>
+
+    <!-- 003 — Versatility -->
+    <section class="scroll-section section-content"
+             data-enter="48" data-leave="60" data-animation="clip-reveal">
+      <div class="section-inner">
+        <span class="section-label">003 / Versatility</span>
+        <h2 class="section-heading">One Machine,<br>Endless Possibilities</h2>
+        <p class="section-body">From silky smoothies to hot soups, frozen desserts to nut butters — replace your entire countertop with a single, masterful appliance.</p>
+      </div>
+    </section>
+
+    <!-- Stats -->
+    <section class="scroll-section section-stats" id="specs"
+             data-enter="60" data-leave="74" data-animation="stagger-up">
+      <div class="stats-grid">
+        <div class="stat">
+          <span class="stat-number" data-value="2.2" data-decimals="1">0</span>
+          <span class="stat-suffix">HP</span>
+          <span class="stat-label">Peak Motor Power</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number" data-value="500" data-decimals="0">0</span>
+          <span class="stat-suffix">ml</span>
+          <span class="stat-label">Max Capacity</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number" data-value="5" data-decimals="0">0</span>
+          <span class="stat-suffix">modes</span>
+          <span class="stat-label">Pre-Programmed</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number" data-value="10" data-decimals="0">0</span>
+          <span class="stat-suffix">years</span>
+          <span class="stat-label">Full Warranty</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 004 — Design -->
+    <section class="scroll-section section-content"
+             data-enter="74" data-leave="86" data-animation="rotate-in">
+      <div class="section-inner">
+        <span class="section-label">004 / Design</span>
+        <h2 class="section-heading">Forged in<br>Stainless Steel</h2>
+        <p class="section-body">Premium brushed stainless steel meets ergonomic engineering. Every curve, every edge — designed to look as powerful as it performs.</p>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="scroll-section section-cta" id="order"
+             data-enter="86" data-leave="100" data-animation="scale-up" data-persist="true">
+      <div class="section-inner cta-inner">
+        <span class="section-label">Experience</span>
+        <h2 class="section-heading cta-heading">Perfection<br>Awaits</h2>
+        <p class="section-body">Join thousands who've elevated their kitchen with the world's most trusted professional blender.</p>
+        <a href="#" class="cta-button">Order Now</a>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- ========== SCRIPTS ========== -->
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js"></script>
+  <script src="js/app.js"></script>
+
+</body>
+</html>
