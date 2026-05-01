@@ -20,6 +20,7 @@
   const canvasWrap = document.getElementById("canvas-wrap");
   const canvas = document.getElementById("canvas");
   const ctx = canvas.getContext("2d");
+  if (!ctx) { console.error("Canvas 2D context unavailable"); return; }
   const darkOverlay = document.getElementById("dark-overlay");
   const scrollContainer = document.getElementById("scroll-container");
   const marqueeWrap = document.getElementById("marquee-wrap");
