@@ -371,7 +371,6 @@
       const target = parseFloat(el.dataset.value);
       const decimals = parseInt(el.dataset.decimals || "0");
 
-      const obj = { val: 0 };
       const trigger = el.closest(".scroll-section");
       const enter = parseFloat(trigger.dataset.enter) / 100;
 
@@ -393,6 +392,8 @@
             const current = target * eased;
             el.textContent =
               decimals > 0 ? current.toFixed(decimals) : Math.round(current);
+          } else if (p < enter) {
+            el.textContent = decimals > 0 ? (0).toFixed(decimals) : "0";
           }
         },
       });
